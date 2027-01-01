@@ -1,0 +1,11 @@
+transaction_id,amount,country,transaction_type,is_fraud
+1,45,UK,Online,0
+2,2500,France,Online,1
+3,120,UK,In-store,0
+4,3200,Germany,Online,1
+5,75,UK,In-store,0
+6,850,Spain,Online,0
+7,4800,UK,Online,1
+8,35,UK,In-store,0
+9,150,France,Online,0
+10,1200,Italy,Online,0

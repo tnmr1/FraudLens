@@ -10,6 +10,24 @@ The project explores financial transaction patterns
 and visualises labelled fraudulent activity using
 synthetic transaction data.
 
+## Dashboard Screenshots
+
+### Dashboard Overview
+
+Interactive fraud analytics dashboard displaying key
+transaction metrics, fraud rates and country-based analysis.
+
+![Dashboard Overview](images/dashboard.png)
+
+### Transaction Analysis
+
+Scatter plot comparison of legitimate and fraudulent
+transactions, with detailed transaction records.
+
+![Transaction Analysis](images/transaction-analysis.png)
+
+*The screenshots demonstrate the application using
+synthetic transaction data.*
 ## Features
 
 - Transaction data exploration and analysis
